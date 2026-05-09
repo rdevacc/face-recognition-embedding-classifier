@@ -1,0 +1,24 @@
+# Virtual Environment
+face_classifier_env/
+face_dataset_env/
+face_embedding_env/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Videos
+videos/
+
+# Augmented dataset
+dataset/augmented_train/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Jupyter
+.ipynb_checkpoints/
+
+# VSCode
+.vscode/
